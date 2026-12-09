@@ -1,1 +1,0 @@
-# Verity-mod-apple-shortcut
